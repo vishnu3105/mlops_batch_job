@@ -12,11 +12,11 @@ emits structured metrics and detailed logs.
 mlops-batch-job/
 ├── run.py            # Main pipeline script
 ├── config.yaml       # Job configuration (seed, window, version)
-├── data.csv          # 10,000-row OHLCV dataset
-├── requirements.txt  # Pinned Python dependencies
-├── Dockerfile        # Container definition
-├── metrics.json      # Sample output from a successful run
-├── run.log           # Sample log from a successful run
+├── data.csv          # 10,000-row data
+├── requirements.txt  # Python dependencies
+├── Dockerfile        # Container
+├── metrics.json      # Sample output
+├── run.log           # Sample log
 └── README.md         # This file
 ```
 
